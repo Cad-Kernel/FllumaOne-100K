@@ -1,0 +1,19 @@
+﻿{
+    "predictions":  "outputs/predictions_full_llm_prompt.jsonl",
+    "output_dir":  "outputs/evaluation_full_llm_prompt_flluma",
+    "count":  10000,
+    "run_flluma":  true,
+    "syntax_valid_rate":  0.9998,
+    "defines_part_rate":  0.9998,
+    "flluma_load_rate":  0.9996,
+    "flluma_build_rate":  0.9996,
+    "solid_valid_rate":  0.9918,
+    "step_export_valid_rate":  0.9918,
+    "mean_code_similarity":  0.8796356507019838,
+    "mean_operation_precision":  0.9995107142857144,
+    "mean_operation_recall":  0.9991217316017319,
+    "mean_operation_f1":  0.999235721925134,
+    "mean_operation_lcs_ratio":  0.9988499783549787,
+    "mean_operation_count_error":  -0.0041,
+    "runtime_seconds":  5421.255
+}

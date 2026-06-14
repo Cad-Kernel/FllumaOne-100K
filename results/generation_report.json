@@ -1,0 +1,19 @@
+﻿{
+    "model_name":  "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "adapter_dir":  "outputs/qwen25_coder_1_5b_lora_full_mixed",
+    "input_jsonl":  "data/full_mixed/test.jsonl",
+    "output_jsonl":  "outputs/predictions_full_mixed.jsonl",
+    "generated_count":  9760,
+    "max_new_tokens":  2048,
+    "temperature":  0.0,
+    "top_p":  0.95,
+    "batch_size":  4,
+    "max_prompt_length":  2048,
+    "resume":  true,
+    "skipped_existing":  240,
+    "runtime_seconds":  61948.084,
+    "average_prompt_chars":  523.41,
+    "average_generated_program_chars":  1750.047,
+    "cuda_available":  true,
+    "gpu_name":  "NVIDIA GeForce RTX 5060 Ti"
+}

@@ -1,0 +1,15 @@
+{
+  "candidate_step_export_valid": 9914,
+  "eval_rows": "outputs/evaluation_full_mixed_flluma/evaluation_rows.jsonl",
+  "export_failed": 5,
+  "export_ok": 9909,
+  "generated_pointcloud_dir": "outputs/chamfer_full_mixed/generated_pointclouds",
+  "limit": 0,
+  "output_dir": "outputs/chamfer_full_mixed",
+  "point_count": 2048,
+  "program_dir": "outputs/evaluation_full_mixed_flluma/generated_programs",
+  "random_seed": 1337,
+  "runtime_seconds": 3341.423,
+  "sampling": "surface_uv",
+  "skipped_existing": 0
+}

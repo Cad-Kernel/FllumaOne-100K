@@ -1,0 +1,11 @@
+# Keep the GitHub reproducibility package lightweight.
+adapter_model.safetensors
+*.safetensors
+*.bin
+checkpoint-*/
+predictions_*.jsonl
+evaluation_rows.*
+data/
+outputs/
+__pycache__/
+*.pyc

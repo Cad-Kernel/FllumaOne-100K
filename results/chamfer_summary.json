@@ -1,0 +1,18 @@
+{
+  "backend": "auto",
+  "count": 9909,
+  "dataset_root": "FllumaOne-100K",
+  "device": "cuda",
+  "export_manifest": "outputs/chamfer_full_mixed/pointcloud_export_manifest.jsonl",
+  "failed_count": 0,
+  "max_chamfer_distance": 0.18011912051588297,
+  "mean_chamfer_distance": 0.0021240856332920784,
+  "median_chamfer_distance": 0.0014905740972608328,
+  "min_chamfer_distance": 0.00030723474628757685,
+  "normalization": "reference_bbox",
+  "ok_count": 9909,
+  "output_dir": "outputs/chamfer_full_mixed",
+  "p90_chamfer_distance": 0.003501855349168185,
+  "p95_chamfer_distance": 0.004853542847558856,
+  "runtime_seconds": 1338.079
+}

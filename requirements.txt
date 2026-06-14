@@ -1,0 +1,11 @@
+transformers>=4.46.0
+datasets
+accelerate
+peft
+safetensors
+tqdm
+numpy
+pandas
+pyarrow
+sentencepiece
+protobuf
